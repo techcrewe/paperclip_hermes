@@ -110,6 +110,11 @@ const adapterDisplayMap: Record<string, AdapterDisplayInfo> = {
     comingSoon: true,
     disabledLabel: "Configure OpenClaw within the App",
   },
+  hermes_gateway: {
+    label: "Hermes Gateway",
+    description: "Invoke a Hermes agent container via HTTP",
+    icon: Bot,
+  },
   process: {
     label: "Process",
     description: "Internal process adapter",
